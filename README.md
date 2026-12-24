@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Praduman Supanekar" />
+  <img src="./assets/banner.svg" width="100%" alt="Praduman Supanekar" />
 </p>
 
 <p align="center">
